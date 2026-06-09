@@ -1,0 +1,15 @@
+C:\Users\LENOVO\OneDrive\Desktop\Abhimanyu\C#-Fundatamental\BasicFundamental\bin\Debug\net10.0\BasicFundamental.exe
+C:\Users\LENOVO\OneDrive\Desktop\Abhimanyu\C#-Fundatamental\BasicFundamental\bin\Debug\net10.0\BasicFundamental.deps.json
+C:\Users\LENOVO\OneDrive\Desktop\Abhimanyu\C#-Fundatamental\BasicFundamental\bin\Debug\net10.0\BasicFundamental.runtimeconfig.json
+C:\Users\LENOVO\OneDrive\Desktop\Abhimanyu\C#-Fundatamental\BasicFundamental\bin\Debug\net10.0\BasicFundamental.dll
+C:\Users\LENOVO\OneDrive\Desktop\Abhimanyu\C#-Fundatamental\BasicFundamental\bin\Debug\net10.0\BasicFundamental.pdb
+C:\Users\LENOVO\OneDrive\Desktop\Abhimanyu\C#-Fundatamental\BasicFundamental\obj\Debug\net10.0\BasicFundamental.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\OneDrive\Desktop\Abhimanyu\C#-Fundatamental\BasicFundamental\obj\Debug\net10.0\BasicFundamental.AssemblyInfoInputs.cache
+C:\Users\LENOVO\OneDrive\Desktop\Abhimanyu\C#-Fundatamental\BasicFundamental\obj\Debug\net10.0\BasicFundamental.AssemblyInfo.cs
+C:\Users\LENOVO\OneDrive\Desktop\Abhimanyu\C#-Fundatamental\BasicFundamental\obj\Debug\net10.0\BasicFundamental.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\OneDrive\Desktop\Abhimanyu\C#-Fundatamental\BasicFundamental\obj\Debug\net10.0\BasicFundamental.sourcelink.json
+C:\Users\LENOVO\OneDrive\Desktop\Abhimanyu\C#-Fundatamental\BasicFundamental\obj\Debug\net10.0\BasicFundamental.dll
+C:\Users\LENOVO\OneDrive\Desktop\Abhimanyu\C#-Fundatamental\BasicFundamental\obj\Debug\net10.0\refint\BasicFundamental.dll
+C:\Users\LENOVO\OneDrive\Desktop\Abhimanyu\C#-Fundatamental\BasicFundamental\obj\Debug\net10.0\BasicFundamental.pdb
+C:\Users\LENOVO\OneDrive\Desktop\Abhimanyu\C#-Fundatamental\BasicFundamental\obj\Debug\net10.0\BasicFundamental.genruntimeconfig.cache
+C:\Users\LENOVO\OneDrive\Desktop\Abhimanyu\C#-Fundatamental\BasicFundamental\obj\Debug\net10.0\ref\BasicFundamental.dll
